@@ -1,0 +1,184 @@
+[
+  {
+    "source": "hero/22f1c48bc111a3ab3810391c2f30f18ac4fc2636",
+    "status": "kept",
+    "dest": "public/images/ingredient-cinnamon.png",
+    "size": [
+      626,
+      471
+    ]
+  },
+  {
+    "source": "hero/2a01c0de5a64e474b8168cdb1dfd574d52e4c181",
+    "status": "kept",
+    "dest": "public/images/hero-thali-oval.jpg",
+    "size": [
+      1774,
+      887
+    ]
+  },
+  {
+    "source": "hero/43d3099a2abb06895d63cc0d719019fcc6bfb4f2",
+    "status": "kept",
+    "dest": "public/images/ingredient-onion.png",
+    "size": [
+      505,
+      361
+    ]
+  },
+  {
+    "source": "hero/465e8fdfaa43e8be317c97ec07811477cd7ac8cc",
+    "status": "kept",
+    "dest": "public/images/meal-thali-c.jpg",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "source": "hero/4c8995cd5f0c51dd0f2dd4c7ad923127d6d658a4",
+    "status": "kept",
+    "dest": "public/images/ingredient-cinnamon-small.png",
+    "size": [
+      313,
+      236
+    ]
+  },
+  {
+    "source": "hero/58636d15e344ada4d9caf0351f58406cc81b0b4c",
+    "status": "kept",
+    "dest": "public/images/ingredient-chilli.png",
+    "size": [
+      370,
+      370
+    ]
+  },
+  {
+    "source": "hero/6704b64d6c9acb6786cc45d29e28f3e343dc7651",
+    "status": "dropped-duplicate-smaller"
+  },
+  {
+    "source": "hero/6ea5a2f3552c89dc513faf8310b4cf52d6eebac9",
+    "status": "dropped-duplicate-smaller"
+  },
+  {
+    "source": "hero/7ccce4b50fd8dfa5ba48300519132b4d89e83111",
+    "status": "kept",
+    "dest": "public/images/fish-oval-small.jpg",
+    "size": [
+      444,
+      222
+    ]
+  },
+  {
+    "source": "hero/97ce57009fc42de26986ec4f39a5d3013ddfc134",
+    "status": "kept",
+    "dest": "public/images/meal-thali-b.jpg",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "source": "hero/a83d6d28e03c1b16aa127c5aa9f500d508990345",
+    "status": "kept",
+    "dest": "public/images/meal-thali-d.jpg",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "source": "hero/a8f452ab76d336a5794f424f32fa9e7fb769e1d2",
+    "status": "kept",
+    "dest": "public/images/meal-thali-e.jpg",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "source": "hero/a9a640c77254076b93a855a077b8bb1776a65b12",
+    "status": "dropped-duplicate-smaller"
+  },
+  {
+    "source": "hero/b1c54e4d659c2e77a19fdde66155cd4f627e3f96",
+    "status": "kept",
+    "dest": "public/images/ingredient-chilli-large.png",
+    "size": [
+      740,
+      740
+    ]
+  },
+  {
+    "source": "hero/bc0bda25ad29cdbf6fec28ba8faa6d28f39b69b4",
+    "status": "kept",
+    "dest": "public/images/meal-kerala-thali-a.jpg",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "source": "hero/c227bda0f8c4c3938c6d2403766c97b103a3a5ec",
+    "status": "dropped-duplicate-smaller"
+  },
+  {
+    "source": "hero/cd47ee7a0f840839ec01a04de7e9d16d6c522310",
+    "status": "dropped-duplicate-smaller"
+  },
+  {
+    "source": "admin/321782bfccd61ce5e3582bc85054678f911d8a2e",
+    "status": "kept",
+    "dest": "public/images/admin-fish-fry.jpg",
+    "size": [
+      400,
+      400
+    ]
+  },
+  {
+    "source": "admin/42baadfbe947993c588d765afb6ec014604149bf",
+    "status": "kept",
+    "dest": "public/images/admin-thali-1.jpg",
+    "size": [
+      320,
+      214
+    ]
+  },
+  {
+    "source": "admin/4a054684b07c79404748626610e7154b6aa54ccf",
+    "status": "kept",
+    "dest": "public/images/admin-thali-3.jpg",
+    "size": [
+      320,
+      214
+    ]
+  },
+  {
+    "source": "admin/7b6c2e9b65699fffff54e4de2b10a98e821942f1",
+    "status": "kept",
+    "dest": "public/images/admin-thali-4.jpg",
+    "size": [
+      320,
+      214
+    ]
+  },
+  {
+    "source": "admin/890733a5a43b1e076161649d06a04604866e8ca7",
+    "status": "kept",
+    "dest": "public/images/admin-thali-2.jpg",
+    "size": [
+      320,
+      214
+    ]
+  },
+  {
+    "source": "admin/c08b8aec70c4e9d16076989b934dbd7ff20ec631",
+    "status": "kept",
+    "dest": "public/images/admin-curry-bowl.jpg",
+    "size": [
+      400,
+      400
+    ]
+  }
+]
