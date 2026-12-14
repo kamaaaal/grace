@@ -4,6 +4,7 @@ import { CATEGORY_LABELS } from "@/lib/types";
 import { cn, formatPrice } from "@/lib/utils";
 import { Badge } from "@/components/ui/Badge";
 import type { MealDraft } from "@/components/admin/MealForm";
+import { withBasePath } from "@/lib/paths";
 
 export function LivePreviewCard({ draft }: { draft: MealDraft }) {
   const price = Number(draft.price);
@@ -19,9 +20,9 @@ export function LivePreviewCard({ draft }: { draft: MealDraft }) {
           <div className="relative aspect-[4/3] overflow-hidden">
             {isBlob ? (
               // eslint-disable-next-line @next/next/no-img-element -- local blob preview
-              <img src={draft.image} alt="" className="h-full w-full object-cover" />
+              <img src={withBasePath(draft.image)} alt="" className="h-full w-full object-cover" />
             ) : (
-              <Image src={draft.image} alt="" fill sizes="360px" className="object-cover" />
+              <Image src={withBasePath(draft.image)} alt="" fill sizes="360px" className="object-cover" />
             )}
           </div>
           <span className="absolute left-3 top-3"><Badge tone="mint">Live</Badge></span>

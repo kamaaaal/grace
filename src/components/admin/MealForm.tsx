@@ -5,6 +5,7 @@ import { Upload, X } from "lucide-react";
 import { CATEGORY_LABELS, type MealCategory } from "@/lib/types";
 import { Field, Input, Select, Textarea } from "@/components/ui/fields";
 import { Toggle } from "@/components/ui/Toggle";
+import { withBasePath } from "@/lib/paths";
 
 export interface MealDraft {
   name: string;
@@ -170,7 +171,7 @@ export function MealForm({
               className={`h-14 w-20 overflow-hidden rounded-xl ring-2 transition focus-visible:outline-none focus-visible:ring-forest ${draft.image === src ? "ring-forest" : "ring-transparent hover:ring-sand"}`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element -- tiny stock picker thumbs */}
-              <img src={src} alt="" className="h-full w-full object-cover" loading="lazy" />
+              <img src={withBasePath(src)} alt="" className="h-full w-full object-cover" loading="lazy" />
             </button>
           ))}
         </div>

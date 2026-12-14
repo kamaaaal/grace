@@ -6,6 +6,7 @@ import { ArrowRight, ChevronLeft, ChevronRight, Clock3, Users } from "lucide-rea
 import type { Meal } from "@/lib/types";
 import { cn, formatPrice } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
+import { withBasePath } from "@/lib/paths";
 
 interface PanelRow {
   label: string;
@@ -85,7 +86,7 @@ export function MealShowcase({ meals }: { meals: Meal[] }) {
           <div aria-hidden className="absolute -right-4 -top-6 h-40 w-40 rounded-full bg-cream-dark/70" />
           <div className="relative h-full w-full overflow-hidden rounded-full shadow-lift ring-1 ring-forest/10">
             <Image
-              src={meal.image}
+              src={withBasePath(meal.image)}
               alt={`${meal.name} — ${meal.categoryLabel}`}
               fill
               sizes="(max-width: 1024px) 80vw, 440px"
@@ -168,7 +169,7 @@ export function MealShowcase({ meals }: { meals: Meal[] }) {
               )}
             >
               <span className={cn("relative h-16 w-16 overflow-hidden rounded-full ring-2 transition", active ? "ring-cream" : "ring-transparent group-hover:ring-sand")}>
-                <Image src={m.image} alt="" fill sizes="64px" className="object-cover" />
+                <Image src={withBasePath(m.image)} alt="" fill sizes="64px" className="object-cover" />
               </span>
               <span className="text-center text-xs font-semibold leading-tight">{m.categoryLabel.replace(" Meal", "")}</span>
               <span className={cn("text-[11px]", active ? "text-cream/70" : "text-ink/45")}>{formatPrice(m.price)}</span>

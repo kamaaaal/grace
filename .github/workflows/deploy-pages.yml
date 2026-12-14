@@ -42,8 +42,25 @@ jobs:
         with:
           static_site_generator: next
 
+      # Root repos (<user>.github.io) serve at / — no basePath.
+      # Project repos serve at /<repo>/ — Next needs basePath at build time.
+      - name: Compute base path
+        id: basepath
+        run: |
+          repo="${GITHUB_REPOSITORY##*/}"
+          owner="${GITHUB_REPOSITORY%%/*}"
+          if [ "$repo" = "${owner}.github.io" ]; then
+            echo "value=" >> "$GITHUB_OUTPUT"
+            echo "Site served at root: https://${owner}.github.io/"
+          else
+            echo "value=/$repo" >> "$GITHUB_OUTPUT"
+            echo "Site served at: https://${owner}.github.io/${repo}/"
+          fi
+
       - name: Build with Next.js
         run: npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.basepath.outputs.value }}
 
       - name: Disable Jekyll (serve _next/ assets)
         run: touch out/.nojekyll

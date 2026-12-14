@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { ArrowRight, Clock3, Leaf } from "lucide-react";
 import { Button } from "@/components/ui/Button";
+import { withBasePath } from "@/lib/paths";
 
 export function HeroSection() {
   return (
@@ -25,7 +26,7 @@ export function HeroSection() {
         className="pointer-events-none absolute -right-10 top-40 hidden h-44 w-44 overflow-hidden rounded-full ring-4 ring-cream lg:block"
       >
         <Image
-          src="/images/meal-thali-c.jpg"
+          src={withBasePath("/images/meal-thali-c.jpg")}
           alt=""
           fill
           sizes="176px"
@@ -35,7 +36,7 @@ export function HeroSection() {
 
       {/* ingredient cutouts */}
       <Image
-        src="/images/ingredient-chilli-large.png"
+        src={withBasePath("/images/ingredient-chilli-large.png")}
         alt=""
         aria-hidden
         width={64}
@@ -43,7 +44,7 @@ export function HeroSection() {
         className="pointer-events-none absolute left-[6%] top-40 hidden rotate-12 opacity-90 xl:block"
       />
       <Image
-        src="/images/ingredient-cinnamon.png"
+        src={withBasePath("/images/ingredient-cinnamon.png")}
         alt=""
         aria-hidden
         width={150}
@@ -89,7 +90,7 @@ export function HeroSection() {
       <div className="relative mx-auto mt-10 max-w-4xl px-4 sm:px-6">
         <div className="overflow-hidden rounded-[2rem] shadow-lift ring-1 ring-forest/10">
           <Image
-            src="/images/hero-thali-oval.jpg"
+            src={withBasePath("/images/hero-thali-oval.jpg")}
             alt="Oval thali plate with rice mound, fish curry, fried fish and sides"
             width={1774}
             height={887}

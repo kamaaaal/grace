@@ -4,6 +4,7 @@ import type { Meal } from "@/lib/types";
 import { cn, formatPrice } from "@/lib/utils";
 import { Badge } from "@/components/ui/Badge";
 import { Toggle } from "@/components/ui/Toggle";
+import { withBasePath } from "@/lib/paths";
 
 export function MealGridCard({
   meal,
@@ -20,7 +21,7 @@ export function MealGridCard({
       <div className="relative bg-cream-light">
         <div className="relative aspect-[4/3] overflow-hidden">
           <Image
-            src={meal.image}
+            src={withBasePath(meal.image)}
             alt={meal.name}
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 360px"
