@@ -10,9 +10,23 @@ for design values (provisional until Figma exports are supplied).
 ```bash
 npm install   # NOTE: if NODE_ENV=production is set, use --include=dev
 npm run dev   # http://localhost:3000
-npm run build && npm run start
+npm run build # static export -> out/ (GitHub Pages ready)
 npm run lint
 ```
+
+## Deploy to GitHub Pages
+
+The site is a static export (`output: 'export'` in `next.config.ts`), targeting
+a root `<username>.github.io` repo — no `basePath` needed.
+
+1. Create an empty repo named `<your-github-username>.github.io` on GitHub.
+2. Push: `git remote add origin git@github.com:<you>/<you>.github.io.git && git push -u origin main`
+3. In repo **Settings → Pages**, set source to **GitHub Actions**.
+4. `.github/workflows/deploy-pages.yml` builds on every push to `main` and
+   deploys `out/` (with `.nojekyll` so `_next/` assets serve correctly).
+
+Local preview of the exact deploy artifact:
+`python3 -m http.server 3344 --directory out` → http://localhost:3344
 
 ## Routes
 
