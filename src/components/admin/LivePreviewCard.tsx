@@ -4,7 +4,7 @@ import { CATEGORY_LABELS } from "@/lib/types";
 import { cn, formatPrice } from "@/lib/utils";
 import { Badge } from "@/components/ui/Badge";
 import type { MealDraft } from "@/components/admin/MealForm";
-import { withBasePath } from "@/lib/paths";
+import { withBasePath } from "@/lib/constants";
 
 export function LivePreviewCard({ draft }: { draft: MealDraft }) {
   const price = Number(draft.price);

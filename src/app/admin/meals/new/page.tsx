@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { useAdmin } from "@/lib/admin-store";
+import { ROUTES } from "@/lib/constants";
 import { AdminPageHeader } from "@/components/admin/AdminPageHeader";
 import { MealForm, draftToMealInput, emptyDraft, validateDraft, type MealDraft } from "@/components/admin/MealForm";
 import { LivePreviewCard } from "@/components/admin/LivePreviewCard";
@@ -23,7 +24,7 @@ export default function AddMealPage() {
     setPublishing(true);
     try {
       await createMeal(draftToMealInput(draft));
-      router.push("/admin/meals");
+      router.push(ROUTES.meals);
     } finally {
       setPublishing(false);
     }
@@ -37,7 +38,7 @@ export default function AddMealPage() {
         action={
           <button
             type="button"
-            onClick={() => router.push("/admin/meals")}
+            onClick={() => router.push(ROUTES.meals)}
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-forest transition hover:text-forest-deep focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest rounded-full px-2 py-1"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden /> Back to meals
@@ -49,7 +50,7 @@ export default function AddMealPage() {
         <section className="rounded-3xl bg-white p-6 shadow-card ring-1 ring-forest/5 sm:p-7" aria-label="Meal details form">
           <MealForm draft={draft} onChange={setDraft} errors={errors} />
           <div className="mt-7 flex flex-wrap justify-end gap-2.5 border-t border-cream-dark/70 pt-5">
-            <Button variant="secondary" onClick={() => router.push("/admin/meals")} disabled={publishing}>
+            <Button variant="secondary" onClick={() => router.push(ROUTES.meals)} disabled={publishing}>
               Cancel
             </Button>
             <Button onClick={() => void publish()} disabled={publishing}>

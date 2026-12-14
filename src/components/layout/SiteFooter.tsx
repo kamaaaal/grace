@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ROUTES } from "@/lib/constants";
 
 export function SiteFooter() {
   return (
@@ -18,8 +19,8 @@ export function SiteFooter() {
           <p className="text-xs font-bold uppercase tracking-[0.22em] text-cream/50">Explore</p>
           <ul className="mt-4 space-y-2.5 text-sm">
             <li><a href="#meals" className="text-cream/80 transition hover:text-cream">Our Meals</a></li>
-            <li><Link href="/admin/meals" className="text-cream/80 transition hover:text-cream">Admin</Link></li>
-            <li><Link href="/admin/kitchen" className="text-cream/80 transition hover:text-cream">Kitchen</Link></li>
+            <li><Link href={ROUTES.meals} className="text-cream/80 transition hover:text-cream">Admin</Link></li>
+            <li><Link href={ROUTES.kitchen} className="text-cream/80 transition hover:text-cream">Kitchen</Link></li>
           </ul>
         </nav>
         <div>

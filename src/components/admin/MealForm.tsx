@@ -5,7 +5,7 @@ import { Upload, X } from "lucide-react";
 import { CATEGORY_LABELS, type MealCategory } from "@/lib/types";
 import { Field, Input, Select, Textarea } from "@/components/ui/fields";
 import { Toggle } from "@/components/ui/Toggle";
-import { withBasePath } from "@/lib/paths";
+import { withBasePath } from "@/lib/constants";
 
 export interface MealDraft {
   name: string;

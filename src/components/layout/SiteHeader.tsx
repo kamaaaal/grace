@@ -5,11 +5,12 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
+import { ROUTES, withBasePath } from "@/lib/constants";
 
 const LINKS = [
   { href: "#meals", label: "Our Meals" },
   { href: "#about", label: "About" },
-  { href: "/admin/meals", label: "Admin" },
+  { href: ROUTES.meals, label: "Admin" },
 ];
 
 export function SiteHeader() {
@@ -44,7 +45,7 @@ export function SiteHeader() {
           {LINKS.map((l) => (
             <a
               key={l.href}
-              href={l.href}
+              href={withBasePath(l.href)}
               className="text-sm font-medium text-ink/70 transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest rounded"
             >
               {l.label}
@@ -71,7 +72,7 @@ export function SiteHeader() {
           {LINKS.map((l) => (
             <a
               key={l.href}
-              href={l.href}
+              href={withBasePath(l.href)}
               onClick={() => setOpen(false)}
               className="block rounded-xl px-3 py-3 text-base font-medium text-ink/80 hover:bg-cream-light hover:text-forest"
             >

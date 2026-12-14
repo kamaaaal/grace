@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { ArrowRight, Clock3, Leaf } from "lucide-react";
 import { Button } from "@/components/ui/Button";
-import { withBasePath } from "@/lib/paths";
+import { withBasePath } from "@/lib/constants";
 
 export function HeroSection() {
   return (

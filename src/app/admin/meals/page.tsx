@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { ChevronDown, Plus, Search } from "lucide-react";
 import { useAdmin } from "@/lib/admin-store";
+import { ROUTES } from "@/lib/constants";
 import type { Meal } from "@/lib/types";
 import { mockStats } from "@/lib/data/mock";
 import { AdminPageHeader } from "@/components/admin/AdminPageHeader";
@@ -69,7 +70,7 @@ export default function MealManagementPage() {
         title="Meal Management"
         subtitle="Create, price and pause the meals on the menu."
         action={
-          <Link href="/admin/meals/new">
+          <Link href={ROUTES.addMeal}>
             <Button>
               <Plus className="h-4 w-4" aria-hidden /> Add Meal
             </Button>
@@ -126,7 +127,7 @@ export default function MealManagementPage() {
             <p className="mx-auto mt-2 max-w-sm text-sm text-ink/60">
               Try a different search, or add a new meal to get started.
             </p>
-            <Link href="/admin/meals/new" className="mt-5 inline-block">
+            <Link href={ROUTES.addMeal} className="mt-5 inline-block">
               <Button>
                 <Plus className="h-4 w-4" aria-hidden /> Add Meal
               </Button>

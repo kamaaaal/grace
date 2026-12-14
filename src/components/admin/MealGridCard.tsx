@@ -4,7 +4,7 @@ import type { Meal } from "@/lib/types";
 import { cn, formatPrice } from "@/lib/utils";
 import { Badge } from "@/components/ui/Badge";
 import { Toggle } from "@/components/ui/Toggle";
-import { withBasePath } from "@/lib/paths";
+import { withBasePath } from "@/lib/constants";
 
 export function MealGridCard({
   meal,

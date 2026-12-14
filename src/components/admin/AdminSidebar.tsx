@@ -5,18 +5,19 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChefHat, LayoutGrid, Menu, UtensilsCrossed, X } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { ROUTES, stripBasePath } from "@/lib/constants";
 
 const NAV = [
-  { href: "/admin/meals", label: "Meal Management", icon: UtensilsCrossed, match: (p: string) => p === "/admin/meals" },
-  { href: "/admin/meals/new", label: "Add New Meal", icon: LayoutGrid, match: (p: string) => p === "/admin/meals/new" },
-  { href: "/admin/kitchen", label: "Kitchen", icon: ChefHat, match: (p: string) => p.startsWith("/admin/kitchen") },
+  { href: ROUTES.meals, label: "Meal Management", icon: UtensilsCrossed, match: (p: string) => p === "/admin/meals" },
+  { href: ROUTES.addMeal, label: "Add New Meal", icon: LayoutGrid, match: (p: string) => p === "/admin/meals/new" },
+  { href: ROUTES.kitchen, label: "Kitchen", icon: ChefHat, match: (p: string) => p.startsWith("/admin/kitchen") },
 ];
 
 function SidebarBody({ onNavigate }: { onNavigate?: () => void }) {
-  const pathname = usePathname();
+  const pathname = stripBasePath(usePathname());
   return (
     <div className="flex h-full flex-col">
-      <Link href="/" onClick={onNavigate} className="flex items-center gap-2.5 px-5 pt-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream/60 rounded">
+      <Link href={ROUTES.home} onClick={onNavigate} className="flex items-center gap-2.5 px-5 pt-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream/60 rounded">
         <span className="flex h-9 w-9 items-center justify-center rounded-full bg-cream font-display text-lg font-semibold text-forest">G</span>
         <span>
           <span className="block font-display text-lg font-semibold leading-none text-cream">Grace Home</span>

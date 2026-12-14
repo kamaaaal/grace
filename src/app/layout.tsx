@@ -19,6 +19,7 @@ export const metadata: Metadata = {
   title: "Grace Home — Kerala Meals, Made With Care",
   description:
     "Traditional Kerala meals and more, prepared fresh. Explore our signature thali plates.",
+  metadataBase: new URL("https://kamaaaal.github.io/grace/"),
 };
 
 export default function RootLayout({

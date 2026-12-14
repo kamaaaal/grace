@@ -6,7 +6,7 @@ import { ArrowRight, ChevronLeft, ChevronRight, Clock3, Users } from "lucide-rea
 import type { Meal } from "@/lib/types";
 import { cn, formatPrice } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
-import { withBasePath } from "@/lib/paths";
+import { withBasePath } from "@/lib/constants";
 
 interface PanelRow {
   label: string;
