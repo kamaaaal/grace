@@ -37,10 +37,12 @@ jobs:
       # ignores folders starting with "_" — Next's static export puts assets
       # under _next/. Adding an empty .nojekyll file disables Jekyll for the
       # deployed artifact so those assets are served correctly.
+      # NOTE: do NOT pass static_site_generator: next — that preset rewrites
+      # next.config (injecting trailingSlash: false), producing .html files
+      # instead of our <route>/index.html layout, which 404s on Pages for
+      # trailing-slash URLs. Plain configure-pages only enables Pages.
       - name: Setup Pages
         uses: actions/configure-pages@v5
-        with:
-          static_site_generator: next
 
       # Root repos (<user>.github.io) serve at / — no basePath.
       # Project repos serve at /<repo>/ — Next needs basePath at build time.
